@@ -32,20 +32,23 @@ I'm a Full Stack Developer from India 🇮🇳 passionate about building scalabl
 - ⚡ Always learning something new!
 
     </td>
-       <td>
-     <p align="center">
+      <td width="50%" valign="top" align="center">
+
   <img
     src="https://github-stats-extended.vercel.app/api?username=atharv2445&show_icons=true&theme=tokyonight&hide_border=true"
-    width="49%"
+    width="100%"
     alt="Atharv GitHub Stats"
   />
+
+  <br/>
+
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=atharv2445&layout=compact&theme=tokyonight&hide_border=true"
-    width="49%"
+    width="100%"
     alt="Top Languages"
   />
-</p>
-       </td> 
+
+</td>
   </tr>
 </table>
 
