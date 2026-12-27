@@ -32,7 +32,9 @@ I'm a Full Stack Developer from India 🇮🇳 passionate about building scalabl
 - ⚡ Always learning something new!
 
     </td>
+       <td>
        ![Atharv's GitHub Stats](https://github-readme-stats.vercel.app/api?username=atharv2445&show_icons=true&theme=tokyonight&hide_border=true)
+       </td> 
   </tr>
 </table>
 
