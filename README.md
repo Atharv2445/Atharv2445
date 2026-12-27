@@ -1,16 +1,12 @@
 # 👋 Hi, I'm Atharv Bhosale
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1B27,100:24283B&height=120&section=header"
-    width="100%"
-  />
+
+
+
   <h3 align="center">
   Full Stack Developer | Java | Spring Boot | MERN | Problem Solver
   </h3>
-</p>
-<h3 align="center">
-  Full Stack Developer | Java | Spring Boot | MERN | Problem Solver
-</h3>
+
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+Scalable+Web+Applications;Exploring+Spring+Boot+%26+Hibernate;Always+Learning+Something+New" />
