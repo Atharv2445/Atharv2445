@@ -17,27 +17,28 @@
 
 ## 🚀 About Me
 
-\<table> \<tr> \<td width="60%" valign="top">
+<table>
+  <tr>
+    <td width="65%" valign="top">
 
 ### Hey, I'm Atharv! 👋
 
-I'm a Full Stack Developer from India 🇮🇳 who enjoys turning ideas into scalable web applications.
+I'm a Full Stack Developer from India 🇮🇳 passionate about building scalable and impactful applications.
 
-- 🔭 Building [**Wanderlust**](https://github.com/Atharv2445/MAJORPROJECT-wanderlust-)
-- 🌱 Exploring **Spring Boot & Hibernate**
-- 💻 Interested in Backend Engineering & Full Stack Development
-- 🧠 Passionate about problem solving and clean code
-- ⚡ Always learning, building and improving.
+- 🔭 Building [Wanderlust](https://github.com/Atharv2445/MAJORPROJECT-wanderlust-)
+- 🌱 Learning Spring Boot & Hibernate
+- 💻 Interested in Backend Engineering
+- 🧠 Love problem solving and clean code
+- ⚡ Always learning something new!
 
-\</td>
-\<td width="40%" align="center" valign="middle">
+    </td>
+    <td width="35%" align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=atharv2445&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true](https://github-readme-stats.vercel.app/api?username=atharv2445\&show_icons=true\&theme=tokyonight\&hide_border=true\&hide_title=true)" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=atharv2445&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" width="100%" />
 
-\</td>
-\</tr>
-\</table>
-
+    </td>
+  </tr>
+</table>
 
 ---
 
