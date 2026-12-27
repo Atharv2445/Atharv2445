@@ -1,5 +1,10 @@
 # 👋 Hi, I'm Atharv Bhosale
-
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1B27,100:24283B&height=120&section=header"
+    width="100%"
+  />
+</p>
 <h3 align="center">
   Full Stack Developer | Java | Spring Boot | MERN | Problem Solver
 </h3>
