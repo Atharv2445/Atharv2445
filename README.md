@@ -1,6 +1,6 @@
-<h3 align="center">
+<h2 align="center">
  👋 Hi, I'm Atharv Bhosale
-</h3>
+</h2>
 
   <h3 align="center">
   Full Stack Developer | Java | Spring Boot | MERN | Problem Solver
