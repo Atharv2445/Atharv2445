@@ -1,4 +1,6 @@
-👋 Hi, I'm Atharv Bhosale
+<h3 align="center">
+ 👋 Hi, I'm Atharv Bhosale
+</h3>
 
   <h3 align="center">
   Full Stack Developer | Java | Spring Boot | MERN | Problem Solver
