@@ -1,9 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1B27,100:24283B&height=20" width="100%"/>
-</div>
-# 👋 Hi, I'm Atharv Bhosale
-
-
+👋 Hi, I'm Atharv Bhosale
 
   <h3 align="center">
   Full Stack Developer | Java | Spring Boot | MERN | Problem Solver
