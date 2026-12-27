@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Atharv Bhosale
 
 <h3 align="center">
-  Full Stack Developer | Java | Spring Boot | React | Problem Solver
+  Full Stack Developer | Java | Spring Boot | MERN| Problem Solver
 </h3>
 
 <p align="center">
