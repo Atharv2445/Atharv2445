@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1B27,100:24283B&height=20" width="100%"/>
+</div>
 # 👋 Hi, I'm Atharv Bhosale
 
 
@@ -154,3 +157,7 @@ A full-stack web application project.
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,100:00D9FF&height=120&section=footer" />
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:24283B,100:1A1B27&height=20" width="100%"/>
+</div>
