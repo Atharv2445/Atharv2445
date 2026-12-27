@@ -17,28 +17,27 @@
 
 ## 🚀 About Me
 
-```javascript
-const atharv = {
-    name: "Atharv Bhosale",
-    location: "India 🇮🇳",
-    role: "Full Stack Developer",
-    currentlyWorkingOn: "Wanderlust",
-    currentlyLearning: ["Spring Boot", "Hibernate"],
-    interests: [
-        "Full Stack Development",
-        "Backend Engineering",
-        "Problem Solving",
-        "Building Scalable Applications"
-    ],
-    funFact: "Learning something new every day!"
-};
-```
+\<table> \<tr> \<td width="60%" valign="top">
 
-- 🔭 Currently working on **[Wanderlust](https://github.com/Atharv2445/MAJORPROJECT-wanderlust-)**
-- 🌱 Currently learning **Spring Boot & Hibernate**
-- 💬 Ask me about **Full Stack Development**
-- 📫 Reach me at **atharvbhosale24@gmail.com**
-- ⚡ Fun fact: Learning something new every day!
+### Hey, I'm Atharv! 👋
+
+I'm a Full Stack Developer from India 🇮🇳 who enjoys turning ideas into scalable web applications.
+
+- 🔭 Building [**Wanderlust**](https://github.com/Atharv2445/MAJORPROJECT-wanderlust-)
+- 🌱 Exploring **Spring Boot & Hibernate**
+- 💻 Interested in Backend Engineering & Full Stack Development
+- 🧠 Passionate about problem solving and clean code
+- ⚡ Always learning, building and improving.
+
+\</td>
+\<td width="40%" align="center" valign="middle">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=atharv2445&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true](https://github-readme-stats.vercel.app/api?username=atharv2445\&show_icons=true\&theme=tokyonight\&hide_border=true\&hide_title=true)" width="100%"/>
+
+\</td>
+\</tr>
+\</table>
+
 
 ---
 
