@@ -100,7 +100,7 @@ I'm a Full Stack Developer from India 🇮🇳 passionate about building scalabl
 ### 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=atharv2445&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=atharv2445&theme=tokyonight&no-frame=true&row=1" />
 </p>
 
 ---
